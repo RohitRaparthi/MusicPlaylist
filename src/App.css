@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.background {
+  height: 100vh;
+  width: 100vw;
+  font-family: Roboto;
+  color: #ffffff;
+}
+.topsec {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/music-playlist/music-playlist-Edsheeran-bg.png');
+  height: 40%;
+  background-size: cover;
+  padding: 30px;
+  padding-left: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.bottomsec {
+  background-color: #152850;
+  height: 60%;
+  padding: 20px;
+  padding-left: 30px;
+  padding-right: 30px;
+  overflow: scroll;
+}
+.artist {
+  font-size: 35px;
+  font-weight: 500;
+  margin-bottom: 0px;
+}
+.artisttype {
+  font-size: 25px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.inputsec {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.songs {
+  font-weight: 500;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+.input {
+  background-color: transparent;
+  border: 1px #cbd5e1 solid;
+  font-size: 20px;
+  border-radius: 5px;
+  padding: 5px;
+  padding-left: 10px;
+  color: #ffffff;
+}
+.listitem {
+  list-style-type: none;
+  padding-left: 0px;
+  margin-top: 30px;
+}
+.eachlist {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.songsec {
+  display: flex;
+  align-items: center;
+}
+.image {
+  width: 300px;
+  margin-right: 20px;
+}
+.duration {
+  font-size: 20px;
+  margin-right: 30px;
+}
+.durationsec {
+  display: flex;
+  align-items: center;
+}
+.button {
+  cursor: pointer;
+  background-color: transparent;
+  border: 0px;
+  color: #ffffff;
+  font-size: 20px;
+}
+.font {
+  font-size: 30px;
+  font-weight: 600;
+}
+.genre {
+  color: #3b82f6;
+}
+.nosongs{
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+}
